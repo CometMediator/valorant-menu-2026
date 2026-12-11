@@ -1,0 +1,6 @@
+# d2z3-00aa1f
+vendor/
+.venv/
+__pycache__/
+*.luac
+# 6aye-97d8
